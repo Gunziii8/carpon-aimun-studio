@@ -13,7 +13,7 @@ This folder contains the studio's first-party reusable workflow instructions.
 | Character & Visual Consistency | Protect approved character and visual identity | Consistency review and correction notes |
 | Video Production & Quality Control | Plan assembly and inspect final media | Production manifest and QC report |
 
-Each skill should live in its own folder and contain a `SKILL.md` file.
+Each skill should live in its own folder and contain a `SKILL.md` file. The first authored skill is [Scriptwriting](scriptwriting/SKILL.md), focused on natural Indonesian narration, narrative pacing, and evidence-aware claims.
 
 Suggested future layout:
 
@@ -50,6 +50,10 @@ Every `SKILL.md` should explain:
 ## Runtime note
 
 A skill is an instruction package, not a model, agent, or media-generation tool. The application must explicitly load the skill instructions into its orchestration runtime. Provider calls must be handled by separate, secure integrations.
+
+## Community research
+
+See [Community Skill & Architecture Audit V1](../../docs/COMMUNITY_SKILL_AUDIT_V1.md) for candidate repositories, adoption decisions, runtime boundaries, and review requirements. Community candidates are references only until their exact versions pass review.
 
 ## Review policy
 
