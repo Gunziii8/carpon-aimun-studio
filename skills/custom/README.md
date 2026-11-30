@@ -13,7 +13,7 @@ This folder contains the studio's first-party reusable workflow instructions.
 | Character & Visual Consistency | Protect approved character and visual identity | Consistency review and correction notes |
 | Video Production & Quality Control | Plan assembly and inspect final media | Production manifest and QC report |
 
-Each skill should live in its own folder and contain a `SKILL.md` file. The first authored skill is [Scriptwriting](scriptwriting/SKILL.md), focused on natural Indonesian narration, narrative pacing, and evidence-aware claims.
+Each skill should live in its own folder and contain a `SKILL.md` file. The first authored skills are [Research & Fact Checking](research-fact-checking/SKILL.md), which builds a traceable evidence dossier, and [Scriptwriting](scriptwriting/SKILL.md), which turns approved research and concepts into natural Indonesian narration.
 
 Suggested future layout:
 
