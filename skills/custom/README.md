@@ -19,6 +19,7 @@ The authored skills are:
 - [Scriptwriting](scriptwriting/SKILL.md): turns approved research and concepts into natural Indonesian narration.
 - [Storyboard Direction](storyboard-direction/SKILL.md): converts approved scripts into shot plans with multi-character staging and continuity.
 - [Character & Visual Consistency](character-visual-consistency/SKILL.md): protects canonical designs and tracks visual continuity across shots and characters.
+- [Video Production & Quality Control](video-production-qc/SKILL.md): coordinates media manifests, edit/render plans, export presets, and end-to-end quality control.
 
 ## Suggested folder layout
 
