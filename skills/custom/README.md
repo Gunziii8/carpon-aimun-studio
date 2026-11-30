@@ -51,7 +51,7 @@ Every `SKILL.md` should explain:
 
 A skill is an instruction package, not a model, agent, or media-generation tool. The application must explicitly load the skill instructions into its orchestration runtime. Provider calls must be handled by separate, secure integrations.
 
-## Community research
+## Character system\n\nCARPON is designed to support future companion and guest characters without changing Aimun's identity. Each character will have a separate, versioned character bible, approved references, voice profile, behavior rules, and explicit relationship records. See [Character System V1](../../docs/character-bible/CHARACTER_SYSTEM_V1.md). No future character is created or approved by this architecture document.\n\n## Community research
 
 See [Community Skill & Architecture Audit V1](../../docs/COMMUNITY_SKILL_AUDIT_V1.md) for candidate repositories, adoption decisions, runtime boundaries, and review requirements. Community candidates are references only until their exact versions pass review.
 
