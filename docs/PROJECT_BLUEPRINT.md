@@ -72,6 +72,8 @@ A skill is a reusable instruction and workflow package. It is not itself an AI m
 - **Media services:** Replaceable voice, image, video, and rendering providers
 - **Repository:** Source code, documentation, prompts, and skill definitions
 
+See [AI Orchestrator Architecture V1](AI_ORCHESTRATOR_ARCHITECTURE_V1.md) for the component boundaries, workflow state machine, artifact contracts, initial data model, API proposal, cost gates, security controls, and implementation milestones.
+
 Secrets and API keys must stay server-side. Never commit credentials to this repository.
 
 ## 7. Cost and safety guardrails
