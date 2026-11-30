@@ -28,7 +28,7 @@ Every video should balance curiosity, entertainment, and useful information.
 
 1. **Creator approval:** Important outputs require review before moving to the next production stage.
 2. **Evidence-aware:** Factual claims must be sourced and uncertainty must be stated.
-3. **Character consistency:** Aimun's approved character references are the source of truth.
+3. **Character consistency:** Every character has an independent, versioned character bible. Aimun's approved references remain the canonical source for Aimun; future friends or guest characters receive separate identities and approved reference sets.
 4. **Cost awareness:** Prefer free or low-cost workflows; never trigger paid generation without explicit approval.
 5. **Modular providers:** AI models, voice tools, image/video generators, and render services must be replaceable.
 6. **Mobile-first control:** The interface must be usable on Android.
@@ -66,7 +66,7 @@ A skill is a reusable instruction and workflow package. It is not itself an AI m
 
 - **Frontend:** Mobile-first web app / PWA
 - **Backend:** Secure orchestration API for projects, jobs, and provider calls
-- **Database:** Project metadata, stage outputs, approvals, and job status
+- **Database:** Project metadata, stage outputs, approvals, job status, character records, character versions, cast membership, and shot-level character continuity
 - **Object storage:** Images, audio, video, and exported files
 - **AI orchestration:** Model adapter plus skill loader
 - **Media services:** Replaceable voice, image, video, and rendering providers
@@ -81,7 +81,7 @@ Secrets and API keys must stay server-side. Never commit credentials to this rep
 - Keep a record of provider, model, settings, and output for each generation.
 - Do not present unsupported claims as facts.
 - Do not use copyrighted music or media without an appropriate license.
-- Preserve approved Aimun references; do not redesign the character without approval.
+- Preserve approved Aimun references; do not redesign the character without approval. Future characters must have separate approved character bibles and must never be blended into Aimun's identity.
 
 ## 8. Suggested repository layout
 
