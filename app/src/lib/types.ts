@@ -71,3 +71,29 @@ export interface Artifact {
   content_text: string | null;
   created_at: string;
 }
+
+export const EVIDENCE_LABEL: Record<string, string> = {
+  fakta_ilmiah: "Fakta ilmiah",
+  sejarah_tercatat: "Sejarah tercatat",
+  mitos: "Mitos",
+  legenda: "Legenda",
+  teori: "Teori",
+  spekulasi: "Spekulasi",
+  fiksi: "Fiksi",
+  perlu_riset: "Perlu riset",
+};
+
+export interface Idea {
+  title: string;
+  premise: string;
+  hook: string;
+  central_question: string;
+  takeaway: string;
+  evidence_label: string;
+  research_needed: boolean;
+  research_questions: string[];
+  comedy_angle: string;
+  aimun_role: string;
+  duration_range: string;
+  risk_note: string;
+}
